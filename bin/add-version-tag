@@ -44,4 +44,4 @@ VERSION=$(
     "$SCRIPT_DIR/../skills/$SKILL_ID/SKILL.md"
   )
 
-git tag "$SKILL-v$VERSION" "$COMMIT_ID" --message "[$SKILL] v$VERSION"
+git tag "$SKILL_ID-v$VERSION" "$COMMIT_ID" --message "[$SKILL_ID] v$VERSION"
