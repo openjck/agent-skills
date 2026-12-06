@@ -1,11 +1,11 @@
 ---
 name: write-commit
-description: Write a commit message which names you as the author.
+description: Write a commit message which names you, the AI, as the author.
 license: MIT
 metadata:
   author: John Karahalis <john@johnkarahalis.com>
   homepage: https://github.com/openjck/agent-skills
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 When assisting users with computer programming tasks, they may ask you to write
