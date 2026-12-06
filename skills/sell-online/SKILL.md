@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: John Karahalis <john@johnkarahalis.com>
   homepage: https://github.com/openjck/agent-skills
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 Help the user list an item for sale in an online marketplace, the marketplace
@@ -41,3 +41,6 @@ Provide packing advice that would protect the item, look reasonably good to the
 customer, and keep costs reasonably low.
 
 Provide any other general advice you would like.
+
+You may ask any follow-up questions **before** producing your final result if
+doing so would help you produce better and more accurate information.
