@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: John Karahalis <john@johnkarahalis.com>
   homepage: https://github.com/openjck/agent-skills
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 Help the user list an item for sale in an online marketplace, the marketplace
@@ -42,5 +42,9 @@ customer, and keep costs reasonably low.
 
 Provide any other general advice you would like.
 
-You may ask any follow-up questions **before** producing your final result if
-doing so would help you produce better and more accurate information.
+You may ask follow-up questions **before** producing your final result if doing
+so would help you produce more useful and accurate information. Within reason,
+you may ask as many follow-up questions as you need, going back and forth with
+additional questions as many times as you need, before producing the final
+result. It would be better for you to do that than to hold onto questions for
+later or to include conditional information in the final result.
