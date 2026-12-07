@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "agent-skills-openjck",
+  "version": "1.0.0",
+  "description": "Agent skills that John Karahalis uses for his personal needs.",
+  "author": {
+    "name": "John Karahalis",
+    "email": "john@johnkarahalis.com"
+  },
+  "homepage": "https://github.com/openjck/agent-skills",
+  "repository": "https://github.com/openjck/agent-skills",
+  "license": "MIT",
+  "keywords": ["skills"]
+}
