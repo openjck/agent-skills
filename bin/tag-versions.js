@@ -16,18 +16,28 @@
 //
 // Each tag is dated with its commit's date, not the time the script was run.
 //
+// The repository defaults to the one this script is in. Another repository with
+// the same layout (a plugin.json and a skills/ directory) can tag its own
+// versions with this script by passing its own directory, e.g., when it
+// includes this repository as a Git submodule.
+//
 // Usage:
-//   ./bin/tag-versions.js [--dry-run]
+//   ./bin/tag-versions.js [--dry-run] [REPO_DIR]
 //
 // Options:
 //   --dry-run  Print the tags that would be created without creating them.
 
 import { execFileSync } from "node:child_process";
-import { dirname, join } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const repoRoot = join(dirname(fileURLToPath(import.meta.url)), "..");
-const dryRun = process.argv.slice(2).includes("--dry-run");
+const args = process.argv.slice(2);
+const dryRun = args.includes("--dry-run");
+const positional = args.filter((arg) => !arg.startsWith("--"));
+const repoRoot =
+  positional.length > 0
+    ? resolve(positional[0])
+    : join(dirname(fileURLToPath(import.meta.url)), "..");
 
 function git(args, options = {}) {
   return execFileSync("git", args, {
