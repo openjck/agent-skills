@@ -45,6 +45,10 @@ build: clean
 
     echo "Built {{zip_path}}"
 
+[doc("Tag every commit where the plugin or a skill changes version.")]
+tag *args:
+    ./bin/tag-versions.js {{args}}
+
 [doc("Remove build output.")]
 clean:
     rm -rf {{dist_dir}}
