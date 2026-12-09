@@ -1,3 +1,4 @@
 {
   "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
+  "extends": ["@openjck/biome-config"],
 }

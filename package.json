@@ -8,6 +8,6 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.10",
-    "@openjck/biome-config": "^2.0.0"
+    "@openjck/biome-config": "^2.2.0"
   }
 }
