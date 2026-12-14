@@ -2,13 +2,13 @@
 name: write-commit-as-author
 description: >-
   When NOT acting as a programming platform (e.g., Claude Code, OpenAI Codex,
-  etc.), write a commit which names you, thet AI, as the author and the user as
+  etc.), write a commit which names you, the AI, as the author and the user as
   the co-author.
 license: MIT
 metadata:
   author: John Karahalis <john@johnkarahalis.com>
   homepage: https://github.com/openjck/agent-skills
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 When working with a user on a computer programming task at a time when you are
