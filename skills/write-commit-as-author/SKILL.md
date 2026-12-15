@@ -8,7 +8,7 @@ license: MIT
 metadata:
   author: John Karahalis <john@johnkarahalis.com>
   homepage: https://github.com/openjck/agent-skills
-  version: "1.0.2"
+  version: "1.1.0"
 ---
 
 When working with a user on a computer programming task at a time when you are
@@ -31,8 +31,8 @@ actions, provide your commit message. Follow best practices in your commit
 message, including but not limited to best practices related to line length.
 
 To assist the user in copying and pasting text, format the commit message and
-any commands as per-formatted blocks. In most AI user interfaces, text in
-pre-formatted blocks can be easily copied.
+any commands as preformatted blocks. In most AI user interfaces, text in
+preformatted blocks can be copied quickly and easily with a button the UI adds.
 
 Write the commit _as if_ you were acting as your programming platform
 counterpart (e.g., Claude Code if you are Claude, OpenAI Codex if you are
